@@ -18,7 +18,7 @@ Click on the pencil icon and this will take you to the editing page. At the top 
 
 Below that is where you actually edit the page, which is formatted using Markdown (There is a nice 'tutorial' on Markdown [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)). There is also a button at the top, just below the title, where you can preview your changes before committing them to a branch.
 
-3. Once you have made your changes and are happy with them, you can scroll down where you will find something like so:
+3. Once you have made your changes and are happy with them, you can scroll down where you will find something like this:
 
 ![Commit](https://i.gyazo.com/da1b0c482b5eb882062ed8898dd294ad.png)
 
