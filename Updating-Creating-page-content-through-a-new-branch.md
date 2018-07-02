@@ -2,7 +2,7 @@
 
 > **Note** This is only relevant to those who are members of the Wiki Contributors team, for those who are not, check [here](test).
 
-Hello fellow team members! Whether you are just joining us and are new to GitHub, or would just like a quick refresher, I hope to show you how to contribute to the project in a simple to understand way. In this case, I will be showing you how to make your changes and then create a new branch in which you can then create a Pull Request (PR) with. 
+Hello fellow team members! Whether you are just joining us and are new to GitHub, or would just like a quick refresher, I hope to show you how to contribute to the project in a simple to understand way. In this case, I will be showing you how to make your changes and then create a new branch in which you can then create a Pull Request (PR) with, as well as how to create a new page. 
 
 If you already have your own PR open, or would like to contribute something to someone else's PR, check [this](test) tutorial out.
 
