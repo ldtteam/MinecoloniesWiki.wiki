@@ -1,6 +1,6 @@
 # Updating/Creating page content through a new branch
 
-> **Note** This is only relevant to those who are members of the Wiki Contributors team, for those who just want to create one quick edit, check [here](test).
+> **Note** This is only relevant to those who are members of the Wiki Contributors team, for those who are not, check [here](test).
 
 Hello fellow team members! Whether you are just joining us and are new to GitHub, or would just like a quick refresher, I hope to show you how to contribute to the project in a simple to understand way. In this case, I will be showing you how to make your changes and then create a new branch in which you can then create a Pull Request (PR) with. 
 
