@@ -1,14 +1,19 @@
-# Updating/Creating page content through a new branch
+# Updating/Creating pages to a new branch on our GitHub
 
 > **Note** This is only relevant to those who are members of the Wiki Contributors team, for those who are not, check [here](test).
 
-Hello fellow team members! Whether you are just joining us and are new to GitHub, or would just like a quick refresher, I hope to show you how to contribute to the project in a simple to understand way. In this case, I will be showing you how to make your changes and then create a new branch in which you can then create a Pull Request (PR) with, as well as how to create a new page. 
-
 If you already have your own PR open, or would like to contribute something to someone else's PR, check [this](test) tutorial out.
+
+
+## Updating page content
+
+Hello fellow team members! Whether you are just joining us and are new to GitHub, or would just like a quick refresher, I hope to show you how to contribute to the project in a simple to understand way. In this case, I will be showing you how to make your changes and then create a new branch in which you can then create a Pull Request (PR) with, as well as how to create a new page. 
 
 ## Updating an existing page
 
-1. We start by going to the main page of our repo [here](https://github.com/ldtteam/MinecoloniesWiki). From there you can browse through the various folders for the page you want to edit (currently workers, tutorials, installation and buildings at the time of making this tutorial). I will be using the Builders page as an example here (Found at workers/builder.md)
+> I will be using the Builders page as an example here (Found at workers/builder.md)
+
+1. We start by going to the main page of our repo [here](https://github.com/ldtteam/MinecoloniesWiki). From there you can browse through the various folders for the page you want to edit (currently workers, tutorials, installation and buildings at the time of making this tutorial).
 
 2. Upon opening the page you will be met with a preview of what the page currently looks like. To edit the page, look towards the top of the page to the right where you will find this:
 
@@ -33,3 +38,21 @@ Having them in your own repository is not a bad thing, but in this case you will
 Below that you find more text boxes, the top one is where you can give a title to the PR, briefly mentioning what the PR will change. Then the larger text box is for you to give a more extended description or breakdown of what is changed. After filling these in, you can click the `Create pull request` button.
 
 5. Once that is done, it will take you to the PR, at this point you can sit back and relax, one of the Administrators of the repository will review the changes that you have made and let you know if something needs changing, or if everything is good, if all is good they will merge it into the main branch and that will be job done!
+
+## Creating pages
+
+> In this example I will be creating the page levels.md at general/levels.md
+
+1. We start by going to the main page of our repo [here](https://github.com/ldtteam/MinecoloniesWiki).
+
+2. From there you can navigate to the folder where you would like to create the file, and at the top left you will find the following 
+
+![File Options](https://i.gyazo.com/198acbe1ecca99e362b716380fd9f525.png) 
+
+Click Create new file. At the top you will now find something akin to this:
+
+![Page Title](https://i.gyazo.com/4c95bc6b77e83c1d64e8389d5d2c3695.png)
+
+This is where you put the name of the page, with the file extension. So for my example I will put in `levels.md`. From there, just add the content you want.
+
+3. From this point on you can follow steps 3-5 above!
